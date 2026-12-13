@@ -6,12 +6,12 @@ plugins {
 
 android {
     namespace = "com.example.calculator"
-    compileSdk = 23
+    compileSdk = 34
 
     defaultConfig {
         applicationId = "com.example.calculator"
-        minSdk = 23
-        targetSdk = 23
+        minSdk = 24
+        targetSdk = 34
         versionCode = 1
         versionName = "1.0"
     }
